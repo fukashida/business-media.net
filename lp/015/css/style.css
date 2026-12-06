@@ -1,0 +1,62 @@
+body {
+    max-width: 370px;
+    width: 100%;
+    margin: auto;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+
+.footer {
+    padding: 15px 0;
+    background: #001835;
+}
+.footer .top{
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    margin: 0 auto 5px;
+    gap: 8px;
+}
+.footer .top a{
+    display: block;
+    text-decoration-line: none;
+    font-size: 12px;
+    color: white;
+}
+.footer p{
+    margin: 0 auto;
+    font-size: 12px;
+    color: white;
+    text-align: center;
+}
+
+.section {
+    position: relative;
+}
+
+.section a {
+    position: absolute;
+    content: "";
+    width: 85%;
+    height: 64px;
+    left: 50%;
+    bottom: 50px;
+    transform: translateX(-50%);
+}
+
+a:hover img {
+    transform: scale(1.05);
+}
+
+.section a img{
+    border-radius: 30px;
+    box-shadow: -1px 4px 2px rgba(0, 0, 0, 0.2);;
+}
+
+.section a.sec05 {
+    bottom: 210px;
+}
