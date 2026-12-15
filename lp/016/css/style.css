@@ -1,0 +1,64 @@
+body {
+    max-width: 430px;
+    width: 100%;
+    margin: auto;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+
+.copywrite {
+    font-size: 12px;
+    padding: 15px !important;
+    color: #ececec;
+    text-align: center;
+    background: #626262;
+}
+
+.copy-links {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+
+.copy-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.section {
+    position: relative;
+}
+
+.section a {
+    position: absolute;
+    content: "";
+    width: 90%;
+    height: 64px;
+    left: 50%;
+    bottom: 275px;
+    transform: translateX(-50%);
+}
+
+a:hover img {
+    transform: scale(1.05);
+}
+
+.section a img{
+    border-radius: 40px;
+    box-shadow: -1px 4px 2px rgba(0, 0, 0, 0.2);;
+}
+
+.section a.sec01 {
+    bottom: 200px;
+}
+.section a.sec06 {
+    bottom: 115px;
+}
+.section a.sec07 {
+    bottom: 115px;
+}
