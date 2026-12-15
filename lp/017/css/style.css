@@ -1,0 +1,100 @@
+@charset "UTF-8";
+/* デフォルト */
+/* レスポンシブ設定 */
+@media screen and (min-width: 321px) {
+  .ssp {
+    display: none;
+  }
+}
+@media screen and (min-width: 430px) {
+  .sp {
+    display: none;
+  }
+}
+@media screen and (max-width: 431px) {
+  .pc {
+    display: none;
+  }
+}
+@media screen and (min-width: 769px) {
+  .tb {
+    display: none;
+  }
+}
+@media screen and (max-width: 768px) {
+  .nb {
+    display: none;
+  }
+}
+/* リセットCSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  width: 100%;
+  margin: auto;
+}
+
+body {
+  max-width: 430px;
+  width: 100%;
+  margin: auto;
+}
+
+footer {
+  background: #000000;
+  padding: 20px 0;
+}
+footer p {
+  font-size: 12px;
+  text-align: center;
+  color: #ffffff;
+  line-height: 1;
+}
+footer div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+footer div a {
+  font-size: 12px;
+  font-weight: normal;
+  color: #ffffff;
+  text-decoration-line: none;
+}
+
+.section {
+    position: relative;
+}
+
+.section a {
+    position: absolute;
+    content: "";
+    width: 90%;
+    height: 58px;
+    left: 50%;
+    bottom: 40px;
+    transform: translateX(-50%);
+}
+
+.section a.cta01 {
+    bottom: 60px;
+}
+.section a.cta05 {
+    bottom: 50px;
+}
+
+a:hover img {
+    transform: scale(1.05);
+}
+
+.section a img{
+    border-radius: 12px;
+    box-shadow: -1px 4px 2px rgba(255, 255, 255, 0.2);;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TMLN8ZD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <!-- End Google Tag Manager -->
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>勝ち筋分析インジケーター</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "ztdj644sp8");
+    </script>
+
+</head>
+<body>
+    
+    <div class="section">
+        <img src="img/head.png" alt="">
+        <a href="https://s.lmes.jp/landing-qr/2008877267-ZTUzgdIB?uLand=Uy0yUf" class="cta"><img src="img/cta.png" alt=""></a>
+    </div>
+    <div class="section">
+        <img src="img/section01.png" alt="">
+        <a href="https://s.lmes.jp/landing-qr/2008877267-ZTUzgdIB?uLand=Uy0yUf" class="cta cta01"><img src="img/cta.png" alt=""></a>
+    </div>
+    <img src="img/section02.png" alt="">
+    <img src="img/section03.png" alt="">
+    <img src="img/section04.png" alt="">
+    <div class="section">
+        <img src="img/section05.png" alt="">
+        <a href="https://s.lmes.jp/landing-qr/2008877267-ZTUzgdIB?uLand=Uy0yUf" class="cta cta05"><img src="img/cta.png" alt=""></a>
+    </div>
+
+    <footer>
+        <div>
+            <a href="https://www.business-media.net/finfo/">特定商取引法</a>
+            <a href="https://www.business-media.net/fprivacy-policy/">プライバシーポリシー</a>
+        </div>
+        <p class="normal">Copyright (C) 2025 株式会社TENSEI All Rights Reserved.</p>
+    </footer>
+
+
+<script src="./js/add_param.js"></script>
+<script>
+  // クエリパラメータを取得
+  document.addEventListener("DOMContentLoaded", () => {
+    const queryParams = getQueryParams();
+    console.log(queryParams);
+
+    // クエリパラメータをクッキーに保存
+    const params = getQueryParams();
+    const queryString = Object.keys(params)
+      .map(
+        (key) =>
+          encodeURIComponent(key) + "=" + encodeURIComponent(params[key])
+      )
+      .join("&");
+    if (queryString) {
+      localStorage.setItem("initial_query_params", queryString);
+    }
+
+    // クエリパラメータをaタグのボタンに追加
+    const aTags = document.querySelectorAll("a");
+    aTags.forEach((aTag) => {
+      aTag.addEventListener("click", (e) => {
+        e.preventDefault();
+        console.log(aTag.href);
+        redirectWithQueryParams(aTag.href);
+      });
+    });
+  });
+</script>   
+    
+    
+
+</body>
+</html>
